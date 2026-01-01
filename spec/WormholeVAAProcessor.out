@@ -1,0 +1,441 @@
+@!@!@STARTMSG 2262:0 @!@!@
+TLC2 Version 2.20 of Day Month 20?? (rev: bb62e53)
+@!@!@ENDMSG 2262 @!@!@
+@!@!@STARTMSG 2187:0 @!@!@
+Running breadth-first search Model-Checking with fp 92 and seed 7565797546670371708 with 8 workers on 5 cores with 1618MB heap and 64MB offheap memory [pid: 32320] (Linux 6.6.87.1-microsoft-standard-WSL2 amd64, Ubuntu 21.0.9 x86_64, MSBDiskFPSet, DiskStateQueue).
+@!@!@ENDMSG 2187 @!@!@
+@!@!@STARTMSG 2220:0 @!@!@
+Starting SANY...
+@!@!@ENDMSG 2220 @!@!@
+Parsing file /home/binsta/defi/worm/wormhole/node/formal/WormholeVAAProcessor.tla
+Parsing file /tmp/tlc-963352484324577191/Naturals.tla (jar:file:/home/binsta/.vscode-server/extensions/tlaplus.vscode-ide-2025.12.162339/tools/tla2tools.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-963352484324577191/Sequences.tla (jar:file:/home/binsta/.vscode-server/extensions/tlaplus.vscode-ide-2025.12.162339/tools/tla2tools.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-963352484324577191/FiniteSets.tla (jar:file:/home/binsta/.vscode-server/extensions/tlaplus.vscode-ide-2025.12.162339/tools/tla2tools.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Semantic processing of module Naturals
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module WormholeVAAProcessor
+Linting of module WormholeVAAProcessor
+@!@!@STARTMSG 2219:0 @!@!@
+SANY finished.
+@!@!@ENDMSG 2219 @!@!@
+@!@!@STARTMSG 2185:0 @!@!@
+Starting... (2025-12-31 22:38:48)
+@!@!@ENDMSG 2185 @!@!@
+@!@!@STARTMSG 2212:0 @!@!@
+Implied-temporal checking--satisfiability problem has 2 branches.
+@!@!@ENDMSG 2212 @!@!@
+@!@!@STARTMSG 2189:0 @!@!@
+Computing initial states...
+@!@!@ENDMSG 2189 @!@!@
+@!@!@STARTMSG 2190:0 @!@!@
+Finished computing initial states: 1 distinct state generated at 2025-12-31 22:38:49.
+@!@!@ENDMSG 2190 @!@!@
+@!@!@STARTMSG 2110:1 @!@!@
+Invariant InvariantPersistenceAfterCrash is violated.
+@!@!@ENDMSG 2110 @!@!@
+@!@!@STARTMSG 2121:1 @!@!@
+The behavior up to this point is:
+@!@!@ENDMSG 2121 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+1: <Initial predicate>
+/\ memoryStorage = {}
+/\ numSignatures = <<0, 0, 0>>
+/\ broadcastDone = {}
+/\ storageDone = {}
+/\ step = 0
+/\ gossipChannel = <<>>
+/\ nodeState = "running"
+/\ persistentDB = {}
+/\ vaaSequence = 1
+/\ broadcastSuccessful = {}
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+2: <GuardianSign line 62, col 5 to line 70, col 23 of module WormholeVAAProcessor>
+/\ memoryStorage = {}
+/\ numSignatures = <<1, 0, 0>>
+/\ broadcastDone = {}
+/\ storageDone = {}
+/\ step = 1
+/\ gossipChannel = <<>>
+/\ nodeState = "running"
+/\ persistentDB = {}
+/\ vaaSequence = 1
+/\ broadcastSuccessful = {}
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2217:4 @!@!@
+3: <NodeCrash line 154, col 5 to line 161, col 40 of module WormholeVAAProcessor>
+/\ memoryStorage = {}
+/\ numSignatures = <<1, 0, 0>>
+/\ broadcastDone = {}
+/\ storageDone = {}
+/\ step = 2
+/\ gossipChannel = <<>>
+/\ nodeState = "crashed"
+/\ persistentDB = {}
+/\ vaaSequence = 1
+/\ broadcastSuccessful = {}
+
+@!@!@ENDMSG 2217 @!@!@
+@!@!@STARTMSG 2201:0 @!@!@
+The coverage statistics at 2025-12-31 22:38:49 (see https://explain.tlapl.us/module-coverage-statistics for how to interpret the following statistics).
+@!@!@ENDMSG 2201 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<memoryStorage line 22, col 5 to line 22, col 17 of module WormholeVAAProcessor>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<numSignatures line 20, col 5 to line 20, col 17 of module WormholeVAAProcessor>: 8
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<broadcastDone line 24, col 5 to line 24, col 17 of module WormholeVAAProcessor>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<storageDone line 25, col 5 to line 25, col 15 of module WormholeVAAProcessor>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<step line 28, col 5 to line 28, col 8 of module WormholeVAAProcessor>: 8
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<gossipChannel line 21, col 5 to line 21, col 17 of module WormholeVAAProcessor>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<nodeState line 27, col 5 to line 27, col 13 of module WormholeVAAProcessor>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<persistentDB line 23, col 5 to line 23, col 16 of module WormholeVAAProcessor>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<vaaSequence line 19, col 5 to line 19, col 15 of module WormholeVAAProcessor>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2779:0 @!@!@
+<broadcastSuccessful line 26, col 5 to line 26, col 23 of module WormholeVAAProcessor>: 1
+@!@!@ENDMSG 2779 @!@!@
+@!@!@STARTMSG 2773:0 @!@!@
+<Init line 37, col 1 to line 37, col 4 of module WormholeVAAProcessor>: 10:10
+@!@!@ENDMSG 2773 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 39, col 24 to line 39, col 50 of module WormholeVAAProcessor: 10:30
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 39, col 31 to line 39, col 43 of module WormholeVAAProcessor: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 40, col 8 to line 40, col 27 of module WormholeVAAProcessor: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 41, col 8 to line 41, col 25 of module WormholeVAAProcessor: 10:9
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 42, col 8 to line 42, col 24 of module WormholeVAAProcessor: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 43, col 8 to line 43, col 25 of module WormholeVAAProcessor: 10:44
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2775:0 @!@!@
+  line 44, col 8 to line 44, col 23 of module WormholeVAAProcessor: 10:9
+@!@!@ENDMSG 2775 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 45, col 8 to line 45, col 31 of module WormholeVAAProcessor: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 47, col 8 to line 47, col 15 of module WormholeVAAProcessor: 10
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<GuardianSign line 61, col 1 to line 61, col 12 of module WormholeVAAProcessor>: 8:70
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 63, col 8 to line 63, col 28 of module WormholeVAAProcessor: 140
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 62, col 8 to line 62, col 23 of module WormholeVAAProcessor: 70
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 63, col 8 to line 63, col 16 of module WormholeVAAProcessor: 70
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 64, col 8 to line 64, col 32 of module WormholeVAAProcessor: 70
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 65, col 8 to line 65, col 46 of module WormholeVAAProcessor: 70
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 66, col 8 to line 66, col 94 of module WormholeVAAProcessor: 70
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 67, col 8 to line 69, col 51 of module WormholeVAAProcessor: 70
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 70, col 8 to line 70, col 23 of module WormholeVAAProcessor: 70
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<MoveToNextVAA line 73, col 1 to line 73, col 13 of module WormholeVAAProcessor>: 0:0
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 74, col 8 to line 74, col 23 of module WormholeVAAProcessor: 41
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 75, col 8 to line 75, col 28 of module WormholeVAAProcessor: 41
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 76, col 8 to line 76, col 32 of module WormholeVAAProcessor: 41
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 77, col 8 to line 77, col 29 of module WormholeVAAProcessor: 41
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 78, col 8 to line 78, col 37 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 79, col 8 to line 81, col 57 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<BroadcastVAAVulnerable line 84, col 1 to line 84, col 22 of module WormholeVAAProcessor>: 0:0
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 85, col 8 to line 85, col 23 of module WormholeVAAProcessor: 12
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 86, col 8 to line 86, col 28 of module WormholeVAAProcessor: 12
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 87, col 8 to line 87, col 22 of module WormholeVAAProcessor: 12
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 92, col 18 to line 92, col 61 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 94, col 26 to line 94, col 55 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 95, col 26 to line 95, col 67 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 96, col 26 to line 96, col 71 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 97, col 26 to line 97, col 81 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 98, col 12 to line 99, col 61 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 100, col 8 to line 100, col 23 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<StoreVAAVulnerable line 103, col 1 to line 103, col 18 of module WormholeVAAProcessor>: 0:0
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 104, col 8 to line 104, col 23 of module WormholeVAAProcessor: 12
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 105, col 8 to line 105, col 28 of module WormholeVAAProcessor: 12
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 106, col 8 to line 106, col 22 of module WormholeVAAProcessor: 12
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 110, col 12 to line 110, col 55 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 111, col 12 to line 111, col 39 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 112, col 12 to line 112, col 51 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 113, col 12 to line 114, col 70 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 115, col 8 to line 115, col 23 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<BroadcastVAACorrect line 118, col 1 to line 118, col 19 of module WormholeVAAProcessor>: 0:0
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 119, col 8 to line 119, col 23 of module WormholeVAAProcessor: 29
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 120, col 8 to line 120, col 28 of module WormholeVAAProcessor: 29
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 121, col 8 to line 121, col 22 of module WormholeVAAProcessor: 29
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 127, col 23 to line 127, col 52 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 128, col 23 to line 128, col 64 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 129, col 23 to line 129, col 52 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 130, col 23 to line 130, col 68 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 131, col 23 to line 131, col 78 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 132, col 23 to line 132, col 66 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 133, col 12 to line 134, col 61 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 135, col 8 to line 135, col 23 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<StoreVAACorrect line 138, col 1 to line 138, col 15 of module WormholeVAAProcessor>: 0:0
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 140, col 8 to line 140, col 28 of module WormholeVAAProcessor: 29
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 141, col 8 to line 141, col 22 of module WormholeVAAProcessor: 29
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 145, col 12 to line 145, col 53 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 146, col 12 to line 146, col 55 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 147, col 12 to line 147, col 51 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 148, col 12 to line 149, col 70 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 150, col 8 to line 150, col 23 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<NodeCrash line 153, col 1 to line 153, col 9 of module WormholeVAAProcessor>: 8:41
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 139, col 8 to line 139, col 23 of module WormholeVAAProcessor: 29
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 154, col 8 to line 154, col 23 of module WormholeVAAProcessor: 33
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 154, col 8 to line 154, col 11 of module WormholeVAAProcessor: 41
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 154, col 15 to line 154, col 23 of module WormholeVAAProcessor: 41
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 155, col 8 to line 155, col 28 of module WormholeVAAProcessor: 74
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 155, col 8 to line 155, col 16 of module WormholeVAAProcessor: 41
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 156, col 8 to line 156, col 29 of module WormholeVAAProcessor: 33
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 157, col 8 to line 157, col 26 of module WormholeVAAProcessor: 33
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 157, col 25 to line 157, col 26 of module WormholeVAAProcessor: 41
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 158, col 8 to line 158, col 23 of module WormholeVAAProcessor: 33
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 158, col 16 to line 158, col 23 of module WormholeVAAProcessor: 41
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 159, col 8 to line 161, col 40 of module WormholeVAAProcessor: 33
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2772:0 @!@!@
+<NodeRecover line 164, col 1 to line 164, col 11 of module WormholeVAAProcessor>: 0:0
+@!@!@ENDMSG 2772 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 165, col 8 to line 165, col 23 of module WormholeVAAProcessor: 24
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 166, col 8 to line 166, col 28 of module WormholeVAAProcessor: 24
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 167, col 8 to line 167, col 29 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 168, col 8 to line 168, col 36 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 169, col 8 to line 169, col 23 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 170, col 8 to line 172, col 40 of module WormholeVAAProcessor: 0
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<InvariantBroadcastConsistency line 205, col 1 to line 205, col 29 of module WormholeVAAProcessor>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 206, col 5 to line 207, col 38 of module WormholeVAAProcessor: 17
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<InvariantPersistenceAfterCrash line 209, col 1 to line 209, col 30 of module WormholeVAAProcessor>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 210, col 5 to line 210, col 50 of module WormholeVAAProcessor: 17
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 210, col 6 to line 210, col 26 of module WormholeVAAProcessor: 17
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  |line 210, col 33 to line 210, col 49 of module WormholeVAAProcessor: 8
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<InvariantMemoryDatabaseConsistency line 212, col 1 to line 212, col 34 of module WormholeVAAProcessor>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 213, col 5 to line 213, col 40 of module WormholeVAAProcessor: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<InvariantQuorumVAARecovery line 215, col 1 to line 215, col 26 of module WormholeVAAProcessor>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 216, col 5 to line 217, col 65 of module WormholeVAAProcessor: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<InvariantCrashRecoveryConsistency line 219, col 1 to line 219, col 33 of module WormholeVAAProcessor>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 220, col 5 to line 220, col 61 of module WormholeVAAProcessor: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<InvariantStorageFirstOrder line 222, col 1 to line 222, col 26 of module WormholeVAAProcessor>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 223, col 5 to line 224, col 31 of module WormholeVAAProcessor: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<InvariantBroadcastReliability line 226, col 1 to line 226, col 29 of module WormholeVAAProcessor>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 227, col 5 to line 227, col 47 of module WormholeVAAProcessor: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2774:0 @!@!@
+<InvariantDataDurability line 229, col 1 to line 229, col 23 of module WormholeVAAProcessor>
+@!@!@ENDMSG 2774 @!@!@
+@!@!@STARTMSG 2221:0 @!@!@
+  line 230, col 5 to line 231, col 60 of module WormholeVAAProcessor: 9
+@!@!@ENDMSG 2221 @!@!@
+@!@!@STARTMSG 2202:0 @!@!@
+End of statistics.
+@!@!@ENDMSG 2202 @!@!@
+@!@!@STARTMSG 2200:0 @!@!@
+Progress(9) at 2025-12-31 22:38:49: 17 states generated (634 s/min), 17 distinct states found (634 ds/min), 1 states left on queue.
+@!@!@ENDMSG 2200 @!@!@
+@!@!@STARTMSG 2199:0 @!@!@
+17 states generated, 17 distinct states found, 1 states left on queue.
+@!@!@ENDMSG 2199 @!@!@
+@!@!@STARTMSG 2194:0 @!@!@
+The depth of the complete state graph search is 9.
+@!@!@ENDMSG 2194 @!@!@
+@!@!@STARTMSG 2186:0 @!@!@
+Finished in 1611ms at (2025-12-31 22:38:49)
+@!@!@ENDMSG 2186 @!@!@
